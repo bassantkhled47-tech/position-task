@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Glory:ital,wght@0,100..800;1,100..800&display=swap');
+
+
+h1 {
+
+    font-size: 48px;
+    font-weight: 700;
+    font-family: "Cairo", sans-serif;
+    color: #000000;
+    margin-bottom: 5px;
+    margin-left: 102px;
+    margin-top: 50px;
+
+   }
+
+h1::after {
+
+    content: "" ;
+    display: block;
+    background-color: #007BFF;
+    width: 120px;
+    height: 6px;
+    border-radius: 5px;
+    margin-bottom: 55px;
+
+
+   }
+
+
+   .products {
+
+
+    display: flex;
+    gap: 12px;
+    margin-bottom: 12px;
+    padding-left: 102px;
+    padding-right: 102px;
+
+
+
+   }
+
+
+   .card {
+
+    width: calc((100%-12px*3)/4);
+    padding: 12px;
+    border: 1px solid #32323232;
+    border-radius: 6px;
+
+   }
+
+   .card-sale {
+
+    position: relative;
+    padding: 12px;
+    border: 1px solid #32323232;
+    border-radius: 6px;
+    overflow: hidden;
+
+
+   }
+
+
+   .card-sale::after {
+
+    content: "SALE";
+    position: absolute;
+    top: 20px;
+    right: -25px;
+    background-color: #007BFF;
+    color:  #FFFFFF;
+    font-size: 22px;
+    font-family: "Glory", sans-serif;
+    font-weight: 700;
+    border-radius: 5px;
+    padding: 8px  40px;
+    transform: rotate(45deg);
+   }
+
+
+
+   img {
+
+    width: 100%;
+    margin-bottom: 12px;
+   }
+
+   h3 {
+
+    font-size: 22px;
+    font-weight: 700;
+    font-family: "Glory", sans-serif;
+    color: #323232;
+    margin-bottom: 12px;
+
+   }
+
+   .desc{
+
+    font-size: 20px;
+    font-weight: 700;
+    font-family: "Glory", sans-serif;
+    color: #32323296;
+    margin-bottom: 12px;
+
+   }
+
+
+   p {
+
+    font-size: 22px;
+    font-weight: 700;
+    font-family: "Glory", sans-serif;
+    color: #28A745;
+    margin-bottom: 12px;
+
+   }
+
+   span {
+
+    font-size: 18px;
+    font-weight: 700;
+    font-family: "Glory", sans-serif;
+    color: #DC3545;
+    text-decoration: line-through  solid  #7a1b24;
+    
+   }
+
+
+  .actions {
+
+    display:flex;
+    gap: 3px;
+     
+  }
+
+   .add-to-cart {
+
+    font-size: 20px;
+    font-weight: 700;
+    font-family: "Glory", sans-serif;
+    color: #FFFFFF;
+    background-color: #007BFF;
+    border: 2px solid  #007BFF;
+    border-bottom-left-radius: 6px;
+    padding: 13px 50px;
+
+   }
+
+
+   .add-to-wish {
+
+    color: #007BFF;
+    border: 2px solid #007BFF;
+    border-bottom-right-radius: 6px;
+    background-color: #FFFFFF;
+    padding: 10px;
+    
+   }
+
